@@ -1,6 +1,6 @@
 const threadCopy = {
   all: "Software, ethical food ventures, calisthenics and spirituality.",
-  software: "I contribute to Django and Linux, build Turnate for Argentine shops, and work on MCP tools and AI answer consistency.",
+  software: "I contribute to Django and Linux, work on MCP tools and study AI answer consistency. I build Turnate, an agent-first and WhatsApp-first POS for Argentine shops.",
   food: "I’m exploring ethical food ventures in Santa Fe, from insect protein and free-range eggs to resilient local production.",
   practice: "Calisthenics and spirituality as practical ways to pay attention."
 };
