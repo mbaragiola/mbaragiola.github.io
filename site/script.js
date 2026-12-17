@@ -1,14 +1,17 @@
 const threadCopy = {
-  all: "Showing all threads. The useful work is usually between categories.",
-  software: "Open source, Django, agentic tooling, and systems that make the next good decision easier.",
-  food: "Local production, insect protein, free-range eggs, and business ideas that respect the living world.",
-  practice: "Calisthenics, attention, spirituality, and the slow work of becoming more capable."
+  all: "Software, ethical food ventures, calisthenics and spirituality.",
+  software: "I contribute to Django and Linux, build Turnate for Argentine shops, and work on MCP tools and AI answer consistency.",
+  food: "I’m exploring ethical food ventures in Santa Fe, from insect protein and free-range eggs to resilient local production.",
+  practice: "Calisthenics and spirituality as practical ways to pay attention."
 };
 
-document.querySelectorAll('.thread').forEach((button) => {
+const threads = document.querySelectorAll('.thread');
+threads.forEach((button) => {
   button.addEventListener('click', () => {
-    document.querySelectorAll('.thread').forEach((item) => item.classList.remove('active'));
-    button.classList.add('active');
+    threads.forEach((item) => {
+      item.classList.toggle('active', item === button);
+      item.setAttribute('aria-pressed', String(item === button));
+    });
     document.querySelector('#thread-output').textContent = threadCopy[button.dataset.thread];
   });
 });
