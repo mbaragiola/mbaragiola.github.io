@@ -19,7 +19,7 @@ function App() {
         <text fg="#e4eee8">Linux · 4 mainline patches · HSR selftest v4 · changes requested</text>
         <text fg="#e4eee8">Django · 7 authored commits · 2 co-authored · 2 open PRs</text>
         <text fg="#e4eee8">django-ninja #1741 · weave-os/router #3189 and #3199</text>
-        <text fg="#e4eee8">consistency-checker · 11 models · 4 labs · 540 answers</text>
+        <text fg="#e4eee8">consistency-checker · 14 models · 4 labs · 630 answers</text>
         <text fg="#e4eee8">gomar and django-ninja-mcp-server · MCP for Claude Code and Codex</text>
         <text marginTop={1} fg="#f1c77b">selected threads</text>
         <text marginTop={1} fg="#9bf3b4">a01  Django, Linux, MCP · Turnate is agent-first and WhatsApp-first</text>
